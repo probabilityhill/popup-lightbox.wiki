@@ -1,1 +1,1 @@
-![eat-candy](https://user-images.githubusercontent.com/74280232/158718692-7987ea8c-86da-491e-88fa-80b505c79576.png)
+![blue-sky](https://user-images.githubusercontent.com/74280232/158719438-5e9873b2-eb0a-4053-8b52-4ad52ae1b139.JPG)
